@@ -1,4 +1,3 @@
-# Contributing code
 1. Fork this repository
 2. Find your desired [git issue](https://github.com/e-nable/LimbForge-Web-App/issues) on this repository and assign it to yourself.
 3. Make your changes on your local. Once you are ready to go:
